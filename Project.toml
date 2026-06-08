@@ -1,0 +1,22 @@
+name = "BosonicEGE"
+uuid = "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+
+[deps]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+Combinatorics = "861a8166-3701-5b0c-9a16-15d98fcdc6aa"
+FileIO = "5789e2e9-d7fb-5bc7-8068-2c6fae9b9549"
+HDF5 = "f67ccb44-e63f-5c2f-98bd-6dc0ccc4ba2f"
+Images = "916415d5-f1e6-5110-898d-aaa5f9f070e0"
+JLD2 = "033835bb-8acc-5ee8-8aae-3f567f8a3819"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+PNGFiles = "f57f5aa1-a3ce-4bc8-8ab9-96f992907883"
+Plots = "91a5bcdd-55d7-5caf-9e0b-520d859cae80"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+
+[compat]
+CairoMakie = "0.15.9"
+FileIO = "1.18.0"
+HDF5 = "0.17.2"
+Images = "0.26.2"
+JLD2 = "0.6.3"
+PNGFiles = "0.4.4"
